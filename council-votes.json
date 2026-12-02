@@ -1,0 +1,111 @@
+{
+  "members": {
+    "keanin-loomis": "Keanin Loomis (Mayor)",
+    "maureen-wilson": "Maureen Wilson (Ward 1)",
+    "cameron-kroetsch": "Cameron Kroetsch (Ward 2)",
+    "nrinder-nann": "Nrinder Nann (Ward 3)",
+    "jason-farr": "Jason Farr (Ward 4)",
+    "matt-francis": "Matt Francis (Ward 5)",
+    "tom-jackson": "Tom Jackson (Ward 6)",
+    "mark-daly": "Mark Daly (Ward 7)",
+    "dawn-danko": "Dawn Danko (Ward 8)",
+    "jonathan-stathakos": "Jonathan Stathakos (Ward 9)",
+    "nicole-trombetta": "Nicole Trombetta (Ward 10)",
+    "mark-tadeson": "Mark Tadeson (Ward 11)",
+    "fred-bennink": "Fred Bennink (Ward 12)",
+    "rick-kunc": "Rick Kunc (Ward 13)",
+    "mike-spadafora": "Mike Spadafora (Ward 14)",
+    "colleen-stewart": "Colleen Stewart (Ward 15)"
+  },
+  "meetings": {
+    "2026-11-30-public-works": {
+      "date": "2026-11-30",
+      "body": "Public Works Committee",
+      "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=216bc724-64e8-438c-9512-2ae956234c06&Agenda=Merged&lang=English"
+    },
+    "2026-11-18-council": {
+      "date": "2026-11-18",
+      "body": "City Council",
+      "agenda": "https://pub-hamilton.escribemeetings.com/Meeting.aspx?Id=3972eb0a-eba9-4bd9-97a3-0bbec4cfe93c&Agenda=Merged&lang=English"
+    }
+  },
+  "issues": [
+    {
+      "id": "hsr-next",
+      "title": "HSR Next service expansion",
+      "topic": "Roads & transit",
+      "motions": [
+        {
+          "id": "hsr-next-recommendation",
+          "meeting": "2026-11-30-public-works",
+          "kind": "Committee recommendation",
+          "title": "Recommend pausing the HSR Next rollout",
+          "summary": "The committee recommended pausing the rollout of HSR Next and funding a two-year review of transit service and funding options with up to $100,000 from the Transit Reserve. The recommendation requires a vote by full council.",
+          "result": "Carried, 11–3",
+          "record": "Contemporaneous reporting",
+          "sources": [
+            {"label": "CHCH News coverage", "url": "https://www.chch.com/chch-news/hamilton-council-to-pause-hsr-next-program-for-two-year-review/"},
+            {"label": "Joey Coleman’s reported roll call", "url": "https://www.livequote.org/author?bsky_handle=joeycoleman.ca"}
+          ],
+          "votes": {
+            "for": ["jason-farr", "matt-francis", "tom-jackson", "mark-daly", "jonathan-stathakos", "nicole-trombetta", "mark-tadeson", "fred-bennink", "rick-kunc", "mike-spadafora", "colleen-stewart"],
+            "against": ["maureen-wilson", "cameron-kroetsch", "dawn-danko"],
+            "absent": ["nrinder-nann"]
+          }
+        },
+        {
+          "id": "hsr-next-deferral",
+          "meeting": "2026-11-30-public-works",
+          "kind": "Procedural vote",
+          "title": "Defer the HSR Next motion to January",
+          "summary": "The committee voted on whether to put off debate until its first Public Works meeting in January 2027. Debate on the main motion continued after the deferral was defeated.",
+          "result": "Defeated, 5–9",
+          "record": "Contemporaneous reporting",
+          "sources": [
+            {"label": "Joey Coleman’s reported roll call", "url": "https://www.livequote.org/author?bsky_handle=joeycoleman.ca"}
+          ],
+          "votes": {
+            "for": ["maureen-wilson", "cameron-kroetsch", "tom-jackson", "mark-daly", "dawn-danko"],
+            "against": ["jason-farr", "matt-francis", "jonathan-stathakos", "nicole-trombetta", "mark-tadeson", "fred-bennink", "rick-kunc", "mike-spadafora", "colleen-stewart"],
+            "absent": ["nrinder-nann"]
+          }
+        },
+        {
+          "id": "hsr-next-waive-notice",
+          "meeting": "2026-11-30-public-works",
+          "kind": "Procedural vote",
+          "title": "Hear the HSR Next motion without advance notice",
+          "summary": "The committee voted to suspend its rules so the HSR Next motion could be introduced and debated at that meeting. The vote required a two-thirds majority.",
+          "result": "Carried, 11–5",
+          "record": "Contemporaneous reporting",
+          "sources": [
+            {"label": "Joey Coleman’s reported roll call", "url": "https://www.livequote.org/hashtag/HamOnt?tab=latest"}
+          ],
+          "votes": {
+            "for": ["jason-farr", "matt-francis", "tom-jackson", "mark-daly", "jonathan-stathakos", "nicole-trombetta", "mark-tadeson", "fred-bennink", "rick-kunc", "mike-spadafora", "colleen-stewart"],
+            "against": ["keanin-loomis", "maureen-wilson", "cameron-kroetsch", "nrinder-nann", "dawn-danko"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "committee-appointments-2026",
+      "title": "Appointments for the new council term",
+      "topic": "Open government",
+      "motions": [
+        {
+          "id": "inaugural-appointments",
+          "meeting": "2026-11-18-council",
+          "kind": "Council decision",
+          "title": "Appoint council members to committees and boards",
+          "summary": "At the inaugural meeting, council confirmed appointments to several committees and boards, including the Planning, Housing and Community Services, and Economic Development committees.",
+          "result": "Appointments approved",
+          "record": "Contemporaneous reporting",
+          "sources": [
+            {"label": "The Hamilton Independent coverage", "url": "https://hamiltonindependent.ca/new-hamilton-council-inaugurated-at-city-hall-committee-membership-decided/"}
+          ]
+        }
+      ]
+    }
+  ]
+}
