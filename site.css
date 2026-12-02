@@ -1,0 +1,94 @@
+:root {
+  color-scheme: light;
+  --paper: #f3f5f2;
+  --sheet: #fbfcfa;
+  --ink: #192821;
+  --muted: #4a5e53;
+  --rule: #bfcac2;
+  --green: #183e31;
+  --gold: #f0d98e;
+  --display: "Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+  --body: "Source Serif 4", Georgia, serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: #141c17;
+    --sheet: #1b2820;
+    --ink: #ecf2ec;
+    --muted: #b1c4b7;
+    --rule: #465c4e;
+    --green: #204536;
+  }
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 var(--body); }
+a { color: inherit; text-underline-offset: .2em; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.05; }
+.wrap { width: min(1120px, 100%); margin-inline: auto; padding-inline: clamp(18px, 4vw, 44px); }
+.masthead { border-bottom: 1px solid var(--rule); }
+.masthead nav {
+  min-height: 64px; display: flex; flex-wrap: wrap; align-items: center;
+  justify-content: space-between; gap: 8px 20px; padding-block: 12px;
+  font: 700 .94rem/1.2 var(--display);
+}
+.brand { font-size: 1.2rem; text-decoration: none; }
+.intro { padding-block: clamp(30px, 6vw, 68px) clamp(20px, 3vw, 32px); }
+h1 { font-size: clamp(2.7rem, 7.2vw, 6.25rem); font-weight: 800; letter-spacing: -.03em; }
+.term { margin-top: 8px; color: var(--muted); font-size: clamp(1rem, 1.8vw, 1.3rem); }
+
+.mayor { display: grid; grid-template-columns: .95fr 1.05fr; background: var(--green); color: #fbfcfa; }
+.mayor-info { padding: clamp(22px, 4.5vw, 52px); align-self: center; }
+.office { font: 700 1rem/1.3 var(--display); color: var(--gold); }
+.mayor h2 { margin-block: 8px 20px; font-size: clamp(2.25rem, 5.1vw, 4.5rem); letter-spacing: -.025em; }
+.office-link {
+  display: inline-flex; align-items: center; min-height: 44px;
+  gap: 1em; padding: 8px 14px; border: 1px solid var(--gold);
+  color: var(--gold); font: 700 1rem/1.3 var(--display); text-decoration: none;
+}
+.office-link:hover { background: var(--gold); color: #183e31; }
+.mayor-photo { position: relative; min-height: clamp(230px, 27vw, 320px); }
+.mayor-photo img { position: absolute; width: 100%; height: 100%; object-fit: contain; }
+
+.directory { margin-block: clamp(36px, 6vw, 64px); }
+.directory-head {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+  gap: 8px 20px; margin-bottom: 16px;
+}
+.directory h2 { font-size: clamp(1.85rem, 4vw, 3rem); letter-spacing: -.035em; }
+.find-ward { padding-block: 8px; font: 700 .95rem/1.4 var(--display); }
+.ward-list {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 24px; margin: 0; padding: 0; list-style: none;
+}
+.ward-list li { display: flex; border-top: 1px solid var(--rule); }
+.ward-link {
+  display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); align-content: center;
+  align-items: baseline; width: 100%; gap: .6rem; padding: 14px 6px;
+  font-family: var(--display); text-decoration: none;
+}
+.ward-link:hover { background: var(--sheet); }
+.ward-link:hover strong { text-decoration: underline; text-underline-offset: .2em; }
+.ward-number { font-size: .82rem; font-weight: 700; color: var(--muted); white-space: nowrap; }
+.ward-name { display: block; font-size: 1.15rem; line-height: 1.2; }
+.ward-area { display: block; margin-top: 3px; font: .91rem/1.35 var(--body); color: var(--muted); }
+
+footer { border-top: 1px solid var(--rule); color: var(--muted); padding-block: 18px 28px; font-size: .9rem; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; }
+
+@media (max-width: 850px) {
+  .ward-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .mayor, .ward-list { grid-template-columns: 1fr; }
+  .mayor-photo { min-height: auto; aspect-ratio: 16 / 9; }
+}
+
+.nav-links {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 24px;
+}
+.nav-links a { padding-block: 8px; }
